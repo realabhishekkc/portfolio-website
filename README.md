@@ -60,10 +60,3 @@ Font Awesome for icons
 Google Fonts for stylish typography
 Contributors and inspiration from various online tutorials
 Thanks for checking out my portfolio!
-
-### Notes:
-1. **Installation Instructions**: These steps are for running the portfolio locally. The instructions can be modified based on how you plan to deploy or host the website.
-2. **Technologies Used**: The stack includes HTML, CSS, JavaScript, WordPress, SEO techniques, and external libraries.
-3. **License**: I've included an MIT License, but you can adjust this based on your preferred licensing.
-4. **Contact Section**: Adjust the email and other personal contact information as per your preference.
-5. **Contributing**: If you'd like others to contribute, the repository can be made public, and you can accept pull requests.
