@@ -1,62 +1,62 @@
-# Abhishek KC - Portfolio Website
+# Abhishek KC — Portfolio (Webnetic Digital Solution)
 
-Welcome to the portfolio of Abhishek KC, a Junior Full Stack Developer. This portfolio showcases my expertise in building user-centric web solutions with a focus on WordPress, SEO optimization, and digital marketing strategies. You can find a collection of my previous projects and a section to contact me directly.
+A production-ready portfolio for **Abhishek KC**, programmer and founder of
+**Webnetic Digital Solution** in Sydney, Australia. Built as a modern,
+performance-first Next.js 14 application and engineered for SEO, AEO (Answer
+Engine Optimization), and local/global (GEO) discoverability.
 
-## Features
-- **Hero Section**: Highlights who I am with a personalized tagline and download options for my resume.
-- **About Me**: A brief description of my experience as a junior full-stack developer.
-- **Projects Section**: A list of projects that I have worked on, including details about the technologies used.
-- **Skills Section**: Displays a visual representation of my skills in WordPress, HTML, CSS, and JavaScript.
-- **Contact Form**: A simple form to contact me directly.
-- **Responsive Design**: The website is mobile-responsive and adjusts to different screen sizes.
+## Tech stack
 
-## Technology Stack
-- **HTML5**
-- **CSS3**
-- **JavaScript**
-- **WordPress** (for website implementation)
-- **SEO** (for optimization in projects)
-- **Font Awesome** (for icons)
-- **Google Fonts** (for font styling)
+- **Next.js 14** (App Router) + **TypeScript**
+- **Tailwind CSS** (custom red / blue / white / black brand palette)
+- **Framer Motion** for scroll reveals and micro-interactions
+- **HTML Canvas** for the interactive, cursor-reactive hero node network
+- `next/font` for self-hosted **Space Grotesk** (display) + **Inter** (body)
 
-## Installation
+## Getting started
 
-To run this portfolio website locally on your computer, follow the steps below:
+```bash
+npm install
+npm run dev      # http://localhost:3000
+npm run build    # production build
+npm start        # serve the production build
+```
 
-1. Clone this repository to your local machine:
+## Project structure
 
-   ```bash
-   git clone https://github.com/realabhishekkc/portfolio-website.git
+```
+app/
+  layout.tsx        # metadata, fonts, JSON-LD injection
+  page.tsx          # composes all sections
+  globals.css       # Tailwind layers + brand utilities
+  api/contact/      # contact form endpoint (validation + honeypot)
+  sitemap.ts        # generated sitemap
+  robots.ts         # generated robots.txt
+components/         # Hero, NeuralCanvas, CaseStudies, About, Services,
+                    # Process, TechStack, ExperienceTimeline, Testimonials,
+                    # Insights, FAQ, Contact, Footer, Navbar, Reveal, …
+lib/
+  data.ts           # single source of truth for all copy/content
+  jsonld.ts         # structured-data graph (kept in sync with data.ts)
+public/             # image assets
+legacy/             # the previous static HTML site, archived
+```
 
-2. Navigate to the project folder:
+## SEO / AEO / GEO
 
-   ```bash
-   cd portfolio
+- **SEO:** semantic HTML, a single H1 with logical H2/H3 hierarchy, full
+  metadata (title, description, canonical, Open Graph, Twitter), descriptive
+  alt text, and performance-first rendering for healthy Core Web Vitals.
+- **AEO:** every key section opens with an answer-first summary, plus a
+  dedicated FAQ with eight specific Q&As. A valid JSON-LD `@graph`
+  (Organization, Person, WebSite, WebPage, FAQPage) lets answer engines parse
+  and cite the content.
+- **GEO:** Sydney / New South Wales / Australia appear naturally in content
+  and in structured-data address fields, alongside clear "works worldwide"
+  signals.
 
-3. Open the index.html file in your web browser to view the website.
+## Configuration
 
-Usage
-Once you have the website running locally, you can:
-
-- Update your information in the "About Me" section.
-- Add more projects in the "Projects" section.
-- Modify the "Skills" section to reflect your skillset.
-- The contact form is purely frontend and doesn't send emails. You can integrate it with a backend service like PHP or a third-party API for full functionality.**
-
-Contributing
-Feel free to fork this repository and make changes. If you would like to contribute improvements or bug fixes, please create a pull request. Make sure to update the documentation accordingly if you add new features.
-
-License
-This project is open-source and available under the MIT License.
-
-Contact
-Email: kc2abhishek@gmail.com
-Website: www.abhishekkc.com
-LinkedIn: Abhishek KC
-GitHub: @realabhishekkc
-
-Acknowledgments
-Font Awesome for icons
-Google Fonts for stylish typography
-Contributors and inspiration from various online tutorials
-Thanks for checking out my portfolio!
+Update `lib/data.ts` for content, `SITE` for URLs/socials, and wire your email
+provider in `app/api/contact/route.ts` (a `// hand off to your provider` marker
+shows where). The Calendly link in `SITE.calendly` is a placeholder.
